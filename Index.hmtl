@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Raphaela 😈💅</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+        body {
+            background: linear-gradient(135deg, #000000, #2d001a);
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .titulo {
+            font-size: 80px;
+            color: #ff4d94;
+            text-shadow: 0 0 20px #ff4d94;
+            margin-bottom: 20px;
+            font-weight: bold;
+            z-index: 10;
+        }
+
+        .emoji-zueira {
+            font-size: 70px;
+            animation: tremer 0.5s infinite alternate;
+        }
+
+        .caixa-texto {
+            background: rgba(0, 0, 0, 0.7);
+            border: 3px solid #ff4d94;
+            border-radius: 20px;
+            padding: 40px;
+            margin: 30px;
+            width: 80%;
+            text-align: center;
+            color: #fff;
+            font-size: 26px;
+            text-shadow: 0 0 10px #fff;
+            z-index: 10;
+            line-height: 1.6;
+            min-height: 150px;
+        }
+
+        .botao {
+            background: linear-gradient(45deg, #ff0055, #ff4d94);
+            border: none;
+            color: white !important;
+            padding: 20px 50px;
+            font-size: 24px;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 0 30px rgba(255, 77, 148, 0.8);
+            font-weight: bold;
+            z-index: 10;
+        }
+
+        .botao:hover {
+            transform: scale(1.1);
+        }
+
+        .opcoes {
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            margin-top: 30px;
+        }
+
+        .btn-opcao {
+            font-size: 28px;
+            padding: 15px 40px;
+        }
+
+        .btn-nao {
+            background: linear-gradient(45deg, #ff0055, #ff4d94) !important;
+            color: white !important;
+            opacity: 1 !important;
+            transform: scale(0.9);
+        }
+
+        .erro-gigante {
+            font-size: 40px;
+            color: red;
+            text-shadow: 0 0 20px red, 0 0 40px red;
+            font-weight: bold;
+            animation: tremer 0.1s infinite alternate;
+        }
+
+        .mensagem-final {
+            font-size: 32px;
+            color: #ffff00;
+            text-shadow: 0 0 20px #ffff00;
+            font-weight: bold;
+            line-height: 1.8;
+        }
+
+        @keyframes tremer {
+            from { transform: rotate(-5deg) scale(1.1); }
+            to { transform: rotate(5deg) scale(1.1); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="titulo">
+        OI RAPHAEL <span class="emoji-zueira">😈🤬</span>
+    </div>
+
+    <div class="caixa-texto" id="areaTexto">
+        OI SÓ PASSANDO PRA AVISAR QUE VOCÊ É UM INÚTIL<br>
+        PORÉM O INÚTIL MAIS DAORA QUE EU JÁ CONHECI<br>
+        ASS. HESTER<br>
+        (Thiago disse que vc e uma girafa!!!!!!!!!) 🦒😂
+    </div>
+
+    <button class="botao" id="botaoAcao" onclick="mostrarPergunta()">
+        CLICA AQUI SEU IDIOTA 💅
+    </button>
+
+    <script>
+        function mostrarPergunta() {
+            var area = document.getElementById('areaTexto');
+            var botao = document.getElementById('botaoAcao');
+
+            area.innerHTML = `
+                AGORA RESPONDE... EU SOU O MELHOR AMIGO DO MUNDO OU NÃO?<br><br>
+                <div class="opcoes">
+                    <button class="botao btn-opcao" onclick="mostrarMensagem()">CLICA AQUI SIM</button>
+                    <button class="botao btn-opcao btn-nao" onclick="mostrarErro()">NÃO SE VC CLICAR VAI DAR ERRO KKK</button>
+                </div>
+            `;
+            botao.style.display = 'none';
+        }
+
+        function mostrarErro() {
+            var area = document.getElementById('areaTexto');
+            area.innerHTML = `
+                <div class="erro-gigante">
+                    ⚠️ ERRO 403: GIRAFA GIGANTE DETECTADA ⚠️<br>
+                    TODOS SE PROTEGAM!!!!!!!!!!! 🦒🚨😂
+                </div>
+                <br><br>
+                <button class="botao" onclick="mostrarMensagem()">VOLTA AÍ SEU IDIOTA 🔙</button>
+            `;
+        }
+
+        function mostrarMensagem() {
+            var area = document.getElementById('areaTexto');
+            area.innerHTML = `
+                <div class="mensagem-final">
+                    ENTÃO RAPHAEL EU FIZ ISSO PRA TE FALAR QUE VC É MUITO ESPECIAL<br>
+                    <span style="font-size: 20px;">(pra hester)</span><br>
+                    PRA MIM VC É SÓ UMA GIRAFA MESMO KKKKK 🦒🤣
+                </div>
+            `;
+        }
+    </script>
+
+</body>
+</html>
